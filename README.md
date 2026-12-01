@@ -1,6 +1,6 @@
 ## StudyPrime
 
-🔗 Live Demo: seifeldeen-div.github.io/StudyPrime
+🔗 Live Demo:  https://haneenwaleed.github.io/StudyPrime/
 
 
 
